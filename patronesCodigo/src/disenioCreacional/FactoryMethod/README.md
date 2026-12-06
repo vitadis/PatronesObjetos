@@ -23,4 +23,4 @@ Básicamente, permite separar la creación de un objeto de su utilización. Así
 - También tienes [diagramas](diagramas.md) para ver el flujo de cada ejercicio.
 
 ## Recursos
-- [Refactoring.guru](https://refactoring.guru/es/design-patterns/factory-method)
+- [Refactoring.guru](https://refactoring.guru/es/design-patterns/factory-method/java/example#lang-features)

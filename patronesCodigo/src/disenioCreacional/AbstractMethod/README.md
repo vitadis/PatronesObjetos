@@ -7,7 +7,7 @@ Básicamente, permite crear varios productos que pertenecen a una misma familia 
 
 **Diferencia con Factory Method:** Factory Method se centra en crear un único producto mediante un método que las subclases redefinen. En cambio, Abstract Factory permite crear varios productos relacionados entre sí mediante una misma fábrica.
 
-![Imagen representativa](../../../../resources/.PAT-Abstract_Method.jpg)
+![Imagen representativa](../../../../resources/PAT-Abstract_Method.jpg)
 
 ## ¿Cuándo usarlo?
 - Cuando necesitas crear familias de objetos relacionados entre sí.

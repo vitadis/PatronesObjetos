@@ -58,7 +58,7 @@ Diseña una estructura utilizando `Abstract Factory` para crear familias de comp
 **Ten en cuenta:**
 - Define las interfaces `Conexion` y `Comando`.
 - Implementa los productos concretos para MySQL, PostgreSQL y MongoDB.
-- Define una interfaz `DatabaseFactory` que establezca los métodos de creación.
+- Define una interfaz `DataBaseFactory` que establezca los métodos de creación.
 - Implementa las fábricas concretas: `MySQLFactory`, `PostgreSQLFactory` y `MongoDBFactory`.
 - Explica cómo garantizarías que una conexión y sus comandos pertenezcan al mismo sistema de bases de datos.
 - ¿Cómo incorporarías un nuevo proveedor sin modificar la lógica principal de la aplicación?

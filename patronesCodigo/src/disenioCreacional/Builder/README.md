@@ -48,6 +48,25 @@ complejo de forma legible.
 - Tienes pequeños [enunciados](enunciados.md) para practicar este patrón.
 - También tienes [diagramas](diagramas.md) para ver el flujo de cada ejercicio.
 
+## Otras formas de implementar Builder
+
+- **[Builder Clásico con Director (*GoF Classic
+  Builder*)](https://refactoring.guru/es/design-patterns/builder/java/example#example-0):** Separa la construcción en
+  una interfaz `Builder`, varios builders concretos para distintas representaciones y un `Director` que orquesta el
+  orden exacto de los pasos.
+- **[Builder Moderno (*Fluent Interface / Static Inner
+  Class*)](https://www.digitalocean.com/community/tutorials/builder-design-pattern-in-java):** Implementa el builder
+  como una clase interna estática que encadena métodos (`this`) y finaliza con `.build()`, ideal para evitar
+  constructores telescópicos y crear objetos inmutables.
+- **[Step Builder (*Builder Encadenado por Pasos
+  Obligatorios*)](https://www.baeldung.com/java-builder-pattern-step-by-step):** Utiliza múltiples interfaces
+  intermedias donde cada método devuelve la interfaz del siguiente paso obligatorio, forzando en tiempo de compilación
+  que el cliente siga un orden estricto y no olvide campos requeridos.
+- **[Builder con Genéricos Recursivos (*Recursive Generics / Self-Bounded
+  Builder*)](https://www.baeldung.com/java-builder-pattern-inheritance):** Permite heredar de un Builder sin perder el
+  encadenamiento fluido de métodos gracias a genéricos recursivos (`Builder<T extends Builder<T>>`), evitando problemas
+  de tipos al combinar clases padre e hija.
+
 ## Recursos
 
 - [Builder Clasico by Refactoring.guru](https://refactoring.guru/es/design-patterns/builder)

@@ -1,9 +1,0 @@
-package disenioCreacional.AbstractMethod.ejer1;
-
-public class VentanaMacOs implements Ventana {
-
-    @Override
-    public void crear() {
-        System.out.println("Se creo una ventana macOs");
-    }
-}

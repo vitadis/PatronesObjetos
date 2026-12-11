@@ -3,12 +3,22 @@ void main() {
     // ----------------------- PATRONES DE DISEÑO CREACIONAL -----------------------
 
     // ____ FACTORY METHOD ____
-    // disenioCreacional.FactoryMethod.ejer1.Checkout.prueba_ejercicio1_factory_method();
-    // disenioCreacional.FactoryMethod.ejer2.Demo.prueba_ejercicio2_factory_method();
-    // disenioCreacional.FactoryMethod.ejer3.Demo.prueba_ejercicio3_factory_method();
+    // patronesCreacionales.factoryMethod.ejer1.Checkout.ejer1();
+    // patronesCreacionales.factoryMethod.ejer2.Demo.ejer2();
+    // patronesCreacionales.factoryMethod.ejer3.Demo.ejer3();
 
     // ____ ABSTRACT METHOD ____
-    // disenioCreacional.AbstractMethod.ejer1.Demo.prueba_ejercicio1_abstract_method();
-    // disenioCreacional.AbstractMethod.ejer2.Demo.prueba_ejercicio2_abstract_method();
-    disenioCreacional.AbstractMethod.ejer3.Demo.prueba_ejercicio3_abstract_method();
+    // patronesCreacionales.abstractMethod.ejer1.Demo.ejer1();
+    // patronesCreacionales.abstractMethod.ejer2.Demo.ejer2();
+    // patronesCreacionales.abstractMethod.ejer3.Demo.ejer3();
+
+    // ____ BUILDER ______
+    // patronesCreacionales.builder.ejer1.Demo.ejer1();
+    // patronesCreacionales.builder.ejer2.Demo.ejer2();
+    // patronesCreacionales.builder.ejer3.Demo.ejer3();
+
+    // ____ PROTOTYPE _____
+    // patronesCreacionales.prototype.ejer1.Demo.ejer1();
+    // patronesCreacionales.prototype.ejer2.Demo.ejer2();
+    // patronesCreacionales.prototype.ejer3.Demo.ejer3();
 }

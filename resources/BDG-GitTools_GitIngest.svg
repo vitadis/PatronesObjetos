@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="28" viewBox="0 0 142 28" fill="none">
+  <rect x="0.5" y="0.5" width="141" height="27" rx="5.5" fill="#161B22" stroke="#30363D" />
+  
+  <g transform="translate(12, 6)" stroke="#3FB950" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 1H4a1.5 1.5 0 0 0-1.5 1.5v11A1.5 1.5 0 0 0 4 15h8a1.5 1.5 0 0 0 1.5-1.5V5.5L9 1z" />
+    <path d="M9 1v4.5h4.5" />
+    <path d="M5.5 9h5M5.5 12h3" />
+  </g>
+  
+  <text x="36" y="18" fill="#E6EDF3" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.2px">GitIngest</text>
+</svg>
